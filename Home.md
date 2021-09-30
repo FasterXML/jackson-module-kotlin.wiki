@@ -12,4 +12,4 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 Note: auto-generated, but not of much use...
 
-* [2.9](http://FasterXML.github.com/jackson-module-kotlin/javadoc/2.9/)
+* [2.12](http://FasterXML.github.io/jackson-module-kotlin/javadoc/2.12/)
