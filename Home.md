@@ -8,8 +8,4 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-(TO BE ADDED)
-
-Note: auto-generated, but not of much use...
-
-* [2.12](http://FasterXML.github.io/jackson-module-kotlin/javadoc/2.12/)
+Since almost all code in Kotlin, no Javadocs published -- someone should figure out how to do Kotlin documentation.
